@@ -5,3 +5,4 @@
 *.sqlite3
 *.db-wal
 *.db-shm
+!src/main/webapp/WEB-INF/studyflow.db
