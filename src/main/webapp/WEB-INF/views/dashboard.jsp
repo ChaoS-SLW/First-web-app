@@ -53,6 +53,15 @@
                   >+ New task</a
                 >
               </div>
+              <div
+                class="col-12 col-lg-5 d-flex flex-wrap gap-2 justify-content-lg-end"
+              >
+                <a
+                  href="<%= request.getContextPath() %>/PlannerController"
+                  class="btn btn-primary rounded-pill px-4"
+                  >+ Add plan</a
+                >
+              </div>
             </div>
           </section>
         </div>
